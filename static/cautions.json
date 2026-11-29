@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T10:44:00.222789+00:00",
+  "updated_at": "2026-11-29T10:48:58.416684+00:00",
   "max_age_days": 365,
   "languages": {
     "en": {
@@ -82,12 +82,11 @@
       "sources_checked": [
         "Google News — తెలుగు",
         "TV9 Telugu",
-        "ABP Desam"
-      ],
-      "sources_unavailable": [
+        "ABP Desam",
         "Sakshi"
       ],
-      "using_previous": true,
+      "sources_unavailable": [],
+      "using_previous": false,
       "articles": [
         {
           "title": "విదేశాల్లో ముఠాగా ఏర్పడి ఏఐ సాయంతో కెనడా బ్యాంకులను మోసం చేసిన భారత్- పాకిస్థానీలు! - Samayam Telugu",
