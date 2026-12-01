@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T12:03:48.052973+00:00",
+  "updated_at": "2026-12-01T19:44:37.652217+00:00",
   "max_age_days": 365,
   "languages": {
     "en": {
@@ -17,6 +17,22 @@
           "language": "en",
           "published_at": "2026-11-30T08:51:11+00:00",
           "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across…"
+        },
+        {
+          "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+          "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+          "publisher": "The Hacker News",
+          "language": "en",
+          "published_at": "2026-12-01T12:36:27+00:00",
+          "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows…"
+        },
+        {
+          "title": "Why the Service Desk Must Rethink Identity Verification",
+          "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+          "publisher": "BleepingComputer",
+          "language": "en",
+          "published_at": "2026-12-01T15:01:11+00:00",
+          "summary": "Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks."
         }
       ]
     },
@@ -82,11 +98,10 @@
       "sources_checked": [
         "Google News — తెలుగు",
         "TV9 Telugu",
-        "ABP Desam"
-      ],
-      "sources_unavailable": [
+        "ABP Desam",
         "Sakshi"
       ],
+      "sources_unavailable": [],
       "using_previous": false,
       "articles": [
         {
