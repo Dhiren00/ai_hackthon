@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T00:53:21.639136+00:00",
+  "updated_at": "2026-12-04T03:27:38.517248+00:00",
   "max_age_days": 365,
   "languages": {
     "en": {
@@ -19,6 +19,14 @@
           "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across…"
         },
         {
+          "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+          "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+          "publisher": "The Hacker News",
+          "language": "en",
+          "published_at": "2026-12-03T12:34:55+00:00",
+          "summary": "AI is simply making them faster and easier to scale."
+        },
+        {
           "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
           "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
           "publisher": "The Hacker News",
@@ -27,21 +35,22 @@
           "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows…"
         },
         {
-          "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-          "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-          "publisher": "BleepingComputer",
+          "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+          "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+          "publisher": "The Hacker News",
           "language": "en",
-          "published_at": "2026-12-01T20:35:25+00:00",
-          "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November."
+          "published_at": "2026-12-03T17:04:49+00:00",
+          "summary": "The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before…"
         }
       ]
     },
     "hi": {
       "sources_checked": [
-        "Google News — हिन्दी",
+        "Google News — हिन्दी"
+      ],
+      "sources_unavailable": [
         "Live Hindustan — Cyber Crime"
       ],
-      "sources_unavailable": [],
       "using_previous": false,
       "articles": [
         {
@@ -59,38 +68,6 @@
           "language": "hi",
           "published_at": "2026-11-23T03:11:14+00:00",
           "summary": "Fake AI Calls: एआई आवाज की नकल वाले फर्जी कॉल कैसे पहचानें?"
-        },
-        {
-          "title": "एआई वॉइस स्कैम अलर्ट: कैसे अपनों की आवाज में बात कर हो रही ठगी? सरकार ने जारी की चेतावनी - Amar Ujala",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR0I1cUNiQlJGTmVucmE1U0Z4V2xTeTRyZURFODBSQWZxWmZIanVJWTVvOWZBSTVxcnQwZEpwZlRoWXhNTzcwZFJya3lPbWdjU1FCOTRQS0dyNVFiRE5jR01qcThXV1pZaW9NeUp6YWVtLVZiZ3M5YjFTVk4tLXhwV3l0Q0NyeXo1UUdJRUFCN1pTR3ZkV3U3NEFiT05GemNnZ1ZxWm9HaVZxdmNQdmFIYVpLYmViZ0M3Z0k4d3BPMWpnUDBDaG1pWi05VFNpZ0ZuQ1RxbU5ySG5MeGl0aUkw?oc=5",
-          "publisher": "Amar Ujala",
-          "language": "hi",
-          "published_at": "2026-10-17T07:00:00+00:00",
-          "summary": "एआई वॉइस स्कैम अलर्ट: कैसे अपनों की आवाज में बात कर हो रही ठगी?"
-        },
-        {
-          "title": "बीमा लोकपाल और IRDAI अफसर बन ठगने वाले गैंग का खुलासा, दिल्ली में पति-पत्नी और साली समेत 4 दबोचे",
-          "url": "https://www.livehindustan.com/ncr/insurance-ombudsman-and-irdai-fake-officers-gang-busted-delhi-police-arrest-four-people-husband-wife-and-sisterinlaw-201765251991716.html",
-          "publisher": "Live Hindustan — Cyber Crime",
-          "language": "hi",
-          "published_at": "2025-12-09T04:47:33+00:00",
-          "summary": "दिल्ली पुलिस ने बीमा लोकपाल और आईआरडीएआई के फर्जी अधिकारी बन लोगों को ठगने वाले एक साइबर फ्रॉड सिंडिकेट का भंडाफोड़ कर पति-पत्नी और साली समेत 4 लोगों को गिरफ्तार किया है।"
-        },
-        {
-          "title": "पुलिस का इन 5 तकनीकों से अपराधियों पर प्रहार, गृह मंत्रालय का I4C बना वरदान; क्या-क्या फायदे",
-          "url": "https://www.livehindustan.com/ncr/police-strikes-at-criminals-using-these-5-techniques-mhas-i4c-proves-to-be-boon-what-are-the-benefits-201782695156890.html",
-          "publisher": "Live Hindustan — Cyber Crime",
-          "language": "hi",
-          "published_at": "2026-06-29T01:36:17+00:00",
-          "summary": "डिजिटल सपोर्ट और एआई के यूज ने पुलिस को साइबर अपराध से निपटने के लिए और मजबूती दी है।"
-        },
-        {
-          "title": "7 राज्यों में दिल्ली पुलिस का बड़ा ऐक्शन, 50 करोड़ के डिजिटल फ्रॉड में शामिल 10 जालसाज दबोचे",
-          "url": "https://www.livehindustan.com/ncr/delhi-police-nabs-10-scammers-in-digital-fraud-crackdown-201765866129339.html",
-          "publisher": "Live Hindustan — Cyber Crime",
-          "language": "hi",
-          "published_at": "2025-12-16T06:40:04+00:00",
-          "summary": "दिल्ली पुलिस ने डिजिटल धोखाधड़ी मामले में अंतर्राज्यीय स्तर पर बड़ी कार्रवाई की है।"
         }
       ]
     },
@@ -98,10 +75,11 @@
       "sources_checked": [
         "Google News — తెలుగు",
         "TV9 Telugu",
-        "ABP Desam",
+        "ABP Desam"
+      ],
+      "sources_unavailable": [
         "Sakshi"
       ],
-      "sources_unavailable": [],
       "using_previous": false,
       "articles": [
         {
@@ -111,14 +89,6 @@
           "language": "te",
           "published_at": "2026-10-21T07:00:00+00:00",
           "summary": "విదేశాల్లో ముఠాగా ఏర్పడి ఏఐ సాయంతో కెనడా బ్యాంకులను మోసం చేసిన భారత్- పాకిస్థానీలు!"
-        },
-        {
-          "title": "WhatsApp Scam: కొత్త మోసం.. వాట్సాప్‌లో ‘NO’ అని రిప్లై ఇస్తున్నారా? మీ బ్యాంక్ ఖాతా ఖాళీ కావచ్చు..!",
-          "url": "https://tv9telugu.com/business/whatsapp-scam-alert-never-reply-no-to-unknown-messages-hyderabad-police-warn-users-1971775.html",
-          "publisher": "TV9 Telugu",
-          "language": "te",
-          "published_at": "2026-12-02T13:33:32+00:00",
-          "summary": "ఇది మోసం అని మీకు అనుమానం ఉంటే వెంటనే 1930 సైబర్ హెల్ప్‌లైన్ నంబర్‌కు కాల్ చేసి ఫిర్యాదు చేయండి.."
         }
       ]
     }
