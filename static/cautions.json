@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:54:46.222408+00:00",
+  "updated_at": "2026-12-08T13:33:37.337936+00:00",
   "max_age_days": 365,
   "languages": {
     "en": {
@@ -19,12 +19,12 @@
           "summary": "AI is simply making them faster and easier to scale."
         },
         {
-          "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-          "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+          "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+          "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
           "publisher": "The Hacker News",
           "language": "en",
-          "published_at": "2026-12-01T12:36:27+00:00",
-          "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows…"
+          "published_at": "2026-12-07T16:12:42+00:00",
+          "summary": "How much can go wrong while you're doing everything you're supposed to?"
         },
         {
           "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
@@ -76,14 +76,6 @@
           "language": "hi",
           "published_at": "2026-04-29T07:00:00+00:00",
           "summary": "ठगी का सबसे खतरनाक तरीका: एआई से बनाया आपका 'जुड़वां', बायोमेट्रिक्स को दी मात, उठाए लाखों के लोन NDTV India"
-        },
-        {
-          "title": "बिहार साइबर क्राइम: बायोमेट्रिक का क्लोन, फर्जी सिम और बैंक खाते खुलवाकर ठगी का खेल बेनकाब - Prabhat Khabar",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTGZTd2pjQUllQlA5V1UtLXFLVDdSUXhMdGhPSC1BanhhVkZPcTFjN3pLX3pjN0Ffb05kSGNTOFJCN2h5ZnRrSXZrVHNQNDc1dG9BdkFoak5LZnVMVE8zOFd3Z01HZDlIN2w1MGlGZGF3cDZSb29JTGV2S0RucTg1UFFkeTF6ZG1ETXNTWjZ1b3JZMV9oZTZlc2JTTm1WTk9uMjZfQWIxU19TVVVkcGVoLUtvdzRPVG5xVUZQd3c3U0tWMy1WeEHSAcsBQVVfeXFMTWVPWGJHc3ZQX3NaSjBkTE45NEdGOFI2YXBENDRER1ltVms4UjVtcGQxYk56SDFhMlZsU1lEd21pdmxvZTlXMjFaelpNY3QwUVltOE85OUptSmxuODJmT091ZHM3Zm5IcDFJRjIwYmNwck9iMlF6SldtVkdpdWRoQWRORFhwUjVzeElvZkZOUTQ3WmRHTjBpSml4RmVSNVA3TjdVNElxTkFsdW42bDRtdWxFc2xQWDh5LU5ybnJyTXcweGVVZG1rYkNLUUE?oc=5",
-          "publisher": "Prabhat Khabar",
-          "language": "hi",
-          "published_at": "2026-09-19T07:00:00+00:00",
-          "summary": "बिहार साइबर क्राइम: बायोमेट्रिक का क्लोन, फर्जी सिम और बैंक खाते खुलवाकर ठगी का खेल बेनकाब Prabhat Khabar"
         }
       ]
     },
