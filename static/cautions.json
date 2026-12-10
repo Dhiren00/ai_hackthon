@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T15:16:23.601107+00:00",
+  "updated_at": "2026-12-10T17:07:59.284539+00:00",
   "max_age_days": 365,
   "languages": {
     "en": {
@@ -11,12 +11,12 @@
       "using_previous": false,
       "articles": [
         {
-          "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-          "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+          "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+          "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
           "publisher": "The Hacker News",
           "language": "en",
-          "published_at": "2026-12-03T12:34:55+00:00",
-          "summary": "AI is simply making them faster and easier to scale."
+          "published_at": "2026-12-10T10:45:54+00:00",
+          "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence…"
         },
         {
           "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
@@ -25,14 +25,6 @@
           "language": "en",
           "published_at": "2026-12-07T16:12:42+00:00",
           "summary": "How much can go wrong while you're doing everything you're supposed to?"
-        },
-        {
-          "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-          "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-          "publisher": "The Hacker News",
-          "language": "en",
-          "published_at": "2026-12-03T17:04:49+00:00",
-          "summary": "The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before…"
         }
       ]
     },
@@ -83,11 +75,10 @@
       "sources_checked": [
         "Google News — తెలుగు",
         "TV9 Telugu",
-        "ABP Desam"
-      ],
-      "sources_unavailable": [
+        "ABP Desam",
         "Sakshi"
       ],
+      "sources_unavailable": [],
       "using_previous": false,
       "articles": [
         {
