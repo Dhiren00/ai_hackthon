@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T16:26:49.483533+00:00",
+  "updated_at": "2026-12-14T17:51:34.722808+00:00",
   "max_age_days": 365,
   "languages": {
     "en": {
@@ -10,6 +10,14 @@
       "sources_unavailable": [],
       "using_previous": false,
       "articles": [
+        {
+          "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+          "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+          "publisher": "The Hacker News",
+          "language": "en",
+          "published_at": "2026-12-14T15:37:39+00:00",
+          "summary": "A cloud service asked an AI assistant to send over private data from a user’s computer."
+        },
         {
           "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
           "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
@@ -25,14 +33,6 @@
           "language": "en",
           "published_at": "2026-12-12T14:10:19+00:00",
           "summary": "Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps."
-        },
-        {
-          "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-          "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-          "publisher": "The Hacker News",
-          "language": "en",
-          "published_at": "2026-12-07T16:12:42+00:00",
-          "summary": "How much can go wrong while you're doing everything you're supposed to?"
         }
       ]
     },
@@ -67,11 +67,10 @@
       "sources_checked": [
         "Google News — తెలుగు",
         "TV9 Telugu",
-        "ABP Desam"
-      ],
-      "sources_unavailable": [
+        "ABP Desam",
         "Sakshi"
       ],
+      "sources_unavailable": [],
       "using_previous": false,
       "articles": [
         {
