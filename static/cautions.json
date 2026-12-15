@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T17:51:34.722808+00:00",
+  "updated_at": "2026-12-15T21:58:59.364209+00:00",
   "max_age_days": 365,
   "languages": {
     "en": {
@@ -25,14 +25,6 @@
           "language": "en",
           "published_at": "2026-12-10T10:45:54+00:00",
           "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence…"
-        },
-        {
-          "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-          "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-          "publisher": "BleepingComputer",
-          "language": "en",
-          "published_at": "2026-12-12T14:10:19+00:00",
-          "summary": "Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps."
         }
       ]
     },
@@ -67,11 +59,12 @@
       "sources_checked": [
         "Google News — తెలుగు",
         "TV9 Telugu",
-        "ABP Desam",
+        "ABP Desam"
+      ],
+      "sources_unavailable": [
         "Sakshi"
       ],
-      "sources_unavailable": [],
-      "using_previous": false,
+      "using_previous": true,
       "articles": [
         {
           "title": "విదేశాల్లో ముఠాగా ఏర్పడి ఏఐ సాయంతో కెనడా బ్యాంకులను మోసం చేసిన భారత్- పాకిస్థానీలు! - Samayam Telugu",
