@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:37:44.622319+00:00",
+  "updated_at": "2026-12-19T08:20:06.265654+00:00",
   "max_age_days": 365,
   "languages": {
     "en": {
@@ -11,12 +11,12 @@
       "using_previous": false,
       "articles": [
         {
-          "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-          "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+          "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+          "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
           "publisher": "The Hacker News",
           "language": "en",
-          "published_at": "2026-12-14T15:37:39+00:00",
-          "summary": "A cloud service asked an AI assistant to send over private data from a user’s computer."
+          "published_at": "2026-12-19T06:57:04+00:00",
+          "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with…"
         }
       ]
     },
@@ -44,6 +44,14 @@
           "language": "hi",
           "published_at": "2026-10-17T07:00:00+00:00",
           "summary": "एआई वॉइस स्कैम अलर्ट: कैसे अपनों की आवाज में बात कर हो रही ठगी?"
+        },
+        {
+          "title": "ठगी का सबसे खतरनाक तरीका: एआई से बनाया आपका 'जुड़वां', बायोमेट्रिक्स को दी मात, उठाए लाखों के लोन - NDTV India",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3l5MHlsS21yNHBEbGFMRTRHQ3k3dkZuM2ktN3R1ZnRUdzJsRWJKTnNjRkR1V1dfTnlkOS03N0tuRk1uQlFhcHZwX3lGY0UtM19mZkdKSzFEY3FKVzVpZUFpMHdoYjE5SUg5c1NtOWxCVXpaaXV4YkFKQTdXendVaXpLLXlveHI1RElwOEw0TXBiazBURXBkbEJHa0tiRkdzb3FUZmlRVS1sRmgtTHNieUVB?oc=5",
+          "publisher": "NDTV India",
+          "language": "hi",
+          "published_at": "2026-04-29T07:00:00+00:00",
+          "summary": "ठगी का सबसे खतरनाक तरीका: एआई से बनाया आपका 'जुड़वां', बायोमेट्रिक्स को दी मात, उठाए लाखों के लोन NDTV India"
         }
       ]
     },
@@ -51,10 +59,11 @@
       "sources_checked": [
         "Google News — తెలుగు",
         "TV9 Telugu",
-        "ABP Desam",
+        "ABP Desam"
+      ],
+      "sources_unavailable": [
         "Sakshi"
       ],
-      "sources_unavailable": [],
       "using_previous": false,
       "articles": [
         {
