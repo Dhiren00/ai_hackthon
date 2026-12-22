@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:25:02.035778+00:00",
+  "updated_at": "2026-12-22T09:22:16.400784+00:00",
   "max_age_days": 365,
   "languages": {
     "en": {
@@ -10,6 +10,14 @@
       "sources_unavailable": [],
       "using_previous": false,
       "articles": [
+        {
+          "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+          "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+          "publisher": "The Hacker News",
+          "language": "en",
+          "published_at": "2026-12-21T12:29:54+00:00",
+          "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today."
+        },
         {
           "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
           "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
@@ -41,22 +49,22 @@
     },
     "te": {
       "sources_checked": [
+        "Google News — తెలుగు",
         "TV9 Telugu",
         "ABP Desam"
       ],
       "sources_unavailable": [
-        "Google News — తెలుగు",
         "Sakshi"
       ],
       "using_previous": false,
       "articles": [
         {
-          "title": "వామ్మో.. వీడు మాములోడు కాదు.. ఏఐ సాయంతో నకిలీ రైల్ వన్ యాప్.. చివరికి ట్విస్ట్..",
-          "url": "https://tv9telugu.com/business/mumbai-techie-creates-fake-railone-app-using-ai-generates-65-fake-tickets-1984947.html",
-          "publisher": "TV9 Telugu",
+          "title": "విదేశాల్లో ముఠాగా ఏర్పడి ఏఐ సాయంతో కెనడా బ్యాంకులను మోసం చేసిన భారత్- పాకిస్థానీలు! - Samayam Telugu",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPX3FvbDJRTHoyVU5tTlFBUG41dVpTMUVUT1Nfc3FFdTJLVjVMaC1TN1l3VFEySEdGNWNnNEhPcjlKbUxzQ3dXaVNMUXNSR2VtbXFpdHZOcHlhOEJzNXpER1VSSWlxSDExZmxUVW9oaHZnaXUycjA1eUZ2OThENnFqdTlQdW5wVFl6akNtQXpiSXZUUWpla2ZvaTJpR2lobVBpN3M5Z21NMmdLWVhTSi1HNWMxV0F6WlRFeXNwWXpvYkE4X2xydW5RRzJ5Z0JNTjV4c1I1V1VHbmJEM1JBa3k1N09WTmtHYnBlZjJsaXZn?oc=5",
+          "publisher": "Samayam Telugu",
           "language": "te",
-          "published_at": "2026-12-21T06:55:59+00:00",
-          "summary": "రైల్వేశాఖ రైల్ వన్ అనే యాప్ ఈ ఏడాదిలో కొత్తగా లాంచ్ చేసింది."
+          "published_at": "2026-10-21T07:00:00+00:00",
+          "summary": "విదేశాల్లో ముఠాగా ఏర్పడి ఏఐ సాయంతో కెనడా బ్యాంకులను మోసం చేసిన భారత్- పాకిస్థానీలు!"
         }
       ]
     }
