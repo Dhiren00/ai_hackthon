@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:13:09.825272+00:00",
+  "updated_at": "2026-12-28T10:07:59.993506+00:00",
   "max_age_days": 365,
   "languages": {
     "en": {
@@ -8,7 +8,7 @@
         "The Hacker News"
       ],
       "sources_unavailable": [],
-      "using_previous": false,
+      "using_previous": true,
       "articles": [
         {
           "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
@@ -46,6 +46,14 @@
           "summary": "एआई वॉइस स्कैम अलर्ट: कैसे अपनों की आवाज में बात कर हो रही ठगी?"
         },
         {
+          "title": "जयपुर : अफसर और सहकर्मी बनकर साइबर ठगी, एआई से आवाज की नकल कर मांग रहे पैसे; पुलिस ने जारी की एडवाइजरी - Amar Ujala",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT1hiYzBUUDFKMFIyM0NNS1c3SmlCZE9HOWhMZjlvdHNYR3h3ckNWemdvV2U4WHlQRU5kdURKdktLQjN2WEVncWtjTGRoUWt2MWtKX2pLQlFQRkt0NDYzQW9mMUQzRzVJaGVlbDhKMHZUUm1hVDdQNVkwNVNHelAzM1VXbG95cS1fa3hxT0g4WnZ1MkR2NEtwZzNMTjM2VW1sd2kwS1IyZUxkaW1FMDRfaHJaR0NBMWVnUnN5UG80RzVFamhNdnFGY1BsaHYzajJSbzZDWjExd2ZCbUHSAeABQVVfeXFMTTVWbDNVM0tmeHRncDBWY3lqekhCMDYwdlE1X2FNUU9PeHQzUFRBUDh5Nl9xSzlYa0RXRFZrb1ZPYUV1VkkxT1JsWUVWZ2lkbFpRTkhzaUo1WVVDbWU2TENVc2JaUnVEaWtycTVQNmNpQmluWWRReHZ6czV4TFJRNGFzSnBjWUtHbzQ4WkREOEcwTTFpQ1NSQ0dpaGtlbnN4Y2trenJ5YWJpdF9Hb0N6aGUzdU5EUkh0TjJYSVlGc0h1WXNWNDlBU0Fndkxsb2Y4X2dlWGVhTG51YXAtZnRIYUU?oc=5",
+          "publisher": "Amar Ujala",
+          "language": "hi",
+          "published_at": "2026-12-28T01:54:52+00:00",
+          "summary": "जयपुर : अफसर और सहकर्मी बनकर साइबर ठगी, एआई से आवाज की नकल कर मांग रहे पैसे; पुलिस ने जारी की एडवाइजरी Amar Ujala"
+        },
+        {
           "title": "बिहार साइबर क्राइम: बायोमेट्रिक का क्लोन, फर्जी सिम और बैंक खाते खुलवाकर ठगी का खेल बेनकाब - Prabhat Khabar",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTGZTd2pjQUllQlA5V1UtLXFLVDdSUXhMdGhPSC1BanhhVkZPcTFjN3pLX3pjN0Ffb05kSGNTOFJCN2h5ZnRrSXZrVHNQNDc1dG9BdkFoak5LZnVMVE8zOFd3Z01HZDlIN2w1MGlGZGF3cDZSb29JTGV2S0RucTg1UFFkeTF6ZG1ETXNTWjZ1b3JZMV9oZTZlc2JTTm1WTk9uMjZfQWIxU19TVVVkcGVoLUtvdzRPVG5xVUZQd3c3U0tWMy1WeEHSAcsBQVVfeXFMTWVPWGJHc3ZQX3NaSjBkTE45NEdGOFI2YXBENDRER1ltVms4UjVtcGQxYk56SDFhMlZsU1lEd21pdmxvZTlXMjFaelpNY3QwUVltOE85OUptSmxuODJmT091ZHM3Zm5IcDFJRjIwYmNwck9iMlF6SldtVkdpdWRoQWRORFhwUjVzeElvZkZOUTQ3WmRHTjBpSml4RmVSNVA3TjdVNElxTkFsdW42bDRtdWxFc2xQWDh5LU5ybnJyTXcweGVVZG1rYkNLUUE?oc=5",
           "publisher": "Prabhat Khabar",
@@ -59,11 +67,10 @@
       "sources_checked": [
         "Google News — తెలుగు",
         "TV9 Telugu",
-        "ABP Desam"
-      ],
-      "sources_unavailable": [
+        "ABP Desam",
         "Sakshi"
       ],
+      "sources_unavailable": [],
       "using_previous": false,
       "articles": [
         {
@@ -73,6 +80,14 @@
           "language": "te",
           "published_at": "2026-10-21T07:00:00+00:00",
           "summary": "విదేశాల్లో ముఠాగా ఏర్పడి ఏఐ సాయంతో కెనడా బ్యాంకులను మోసం చేసిన భారత్- పాకిస్థానీలు!"
+        },
+        {
+          "title": "RBI: సైబర్ మోసంలో మీ డబ్బు కోల్పోయారా..? రూ.25 వేల వరకు పొందవచ్చు.. జస్ట్ ఈ పని చేయండి..",
+          "url": "https://tv9telugu.com/business/rbi-new-cyber-fraud-compensation-rules-from-january-1-2027-eligible-bank-customers-can-get-up-to-rs-25000-check-eligibility-and-claim-process-1989739.html",
+          "publisher": "TV9 Telugu",
+          "language": "te",
+          "published_at": "2026-12-28T08:05:18+00:00",
+          "summary": "ప్రస్తుతం బ్యాంకులపై సైబర్ దాడులు ఎక్కువగా జరుగుతున్న క్రమంలో రీఫండ్, పరిహారం నిబంధనల గురించి తెలుసుకునేందుకు చాలామంది ఖాతాదారులు ఆసక్తి చూపిస్తున్నారు."
         }
       ]
     }
