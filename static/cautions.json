@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:42:23.586818+00:00",
+  "updated_at": "2026-12-31T09:43:11.910029+00:00",
   "max_age_days": 365,
   "languages": {
     "en": {
@@ -21,12 +21,13 @@
       ]
     },
     "hi": {
-      "sources_checked": [],
+      "sources_checked": [
+        "Google News — हिन्दी"
+      ],
       "sources_unavailable": [
-        "Google News — हिन्दी",
         "Live Hindustan — Cyber Crime"
       ],
-      "using_previous": true,
+      "using_previous": false,
       "articles": [
         {
           "title": "Fake AI Calls: एआई आवाज की नकल वाले फर्जी कॉल कैसे पहचानें? कभी नहीं होगी ठगी - ABP News",
@@ -64,14 +65,13 @@
     },
     "te": {
       "sources_checked": [
+        "Google News — తెలుగు",
         "TV9 Telugu",
         "ABP Desam",
         "Sakshi"
       ],
-      "sources_unavailable": [
-        "Google News — తెలుగు"
-      ],
-      "using_previous": true,
+      "sources_unavailable": [],
+      "using_previous": false,
       "articles": [
         {
           "title": "విదేశాల్లో ముఠాగా ఏర్పడి ఏఐ సాయంతో కెనడా బ్యాంకులను మోసం చేసిన భారత్- పాకిస్థానీలు! - Samayam Telugu",
@@ -82,12 +82,12 @@
           "summary": "విదేశాల్లో ముఠాగా ఏర్పడి ఏఐ సాయంతో కెనడా బ్యాంకులను మోసం చేసిన భారత్- పాకిస్థానీలు!"
         },
         {
-          "title": "న్యూఇయర్ కానుకగా కేంద్రం నుంచి రూ.2,500..? వైరల్ అవుతున్న మెసేజ్ వెనుక నిజమిదే!",
-          "url": "https://tv9telugu.com/business/new-year-rs-2500-whatsapp-scam-beware-of-fake-government-cash-benefit-messages-and-fraudulent-links-1990525.html",
+          "title": "బ్యాంకులపై సైబర్ దాడుల కలకలం.. అసలేం జరుగుతోంది?",
+          "url": "https://tv9telugu.com/videos/indian-banks-cyber-attacks-sbi-data-leak-axis-bank-incident-and-rs-92-54-crore-fraud-video-tv9d-1992212.html",
           "publisher": "TV9 Telugu",
           "language": "te",
-          "published_at": "2026-12-29T07:44:42+00:00",
-          "summary": "న్యూఇయర్ వస్తున్న సందర్భంగా అనేక రకాల నకిలీ లింకులు సోషల్ మీడియాలో ఫార్వర్డ్ అవుతున్నాయి."
+          "published_at": "2026-12-31T09:39:22+00:00",
+          "summary": "బ్యాంక్ ఆఫ్ మహారాష్ట్రలో 1,113 అనధికార లావాదేవీల ద్వారా రూ.92.54 కోట్ల మోసం జరిగినట్లు ఆరోపణలు రావడం ఆందోళన కలిగిస్తోంది."
         }
       ]
     }
