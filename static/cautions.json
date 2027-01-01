@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:43:11.910029+00:00",
+  "updated_at": "2027-01-01T10:01:35.287244+00:00",
   "max_age_days": 365,
   "languages": {
     "en": {
@@ -38,14 +38,6 @@
           "summary": "Fake AI Calls: एआई आवाज की नकल वाले फर्जी कॉल कैसे पहचानें?"
         },
         {
-          "title": "एआई वॉइस स्कैम अलर्ट: कैसे अपनों की आवाज में बात कर हो रही ठगी? सरकार ने जारी की चेतावनी - Amar Ujala",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR0I1cUNiQlJGTmVucmE1U0Z4V2xTeTRyZURFODBSQWZxWmZIanVJWTVvOWZBSTVxcnQwZEpwZlRoWXhNTzcwZFJya3lPbWdjU1FCOTRQS0dyNVFiRE5jR01qcThXV1pZaW9NeUp6YWVtLVZiZ3M5YjFTVk4tLXhwV3l0Q0NyeXo1UUdJRUFCN1pTR3ZkV3U3NEFiT05GemNnZ1ZxWm9HaVZxdmNQdmFIYVpLYmViZ0M3Z0k4d3BPMWpnUDBDaG1pWi05VFNpZ0ZuQ1RxbU5ySG5MeGl0aUkw?oc=5",
-          "publisher": "Amar Ujala",
-          "language": "hi",
-          "published_at": "2026-10-17T07:00:00+00:00",
-          "summary": "एआई वॉइस स्कैम अलर्ट: कैसे अपनों की आवाज में बात कर हो रही ठगी?"
-        },
-        {
           "title": "जयपुर : अफसर और सहकर्मी बनकर साइबर ठगी, एआई से आवाज की नकल कर मांग रहे पैसे; पुलिस ने जारी की एडवाइजरी - Amar Ujala",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT1hiYzBUUDFKMFIyM0NNS1c3SmlCZE9HOWhMZjlvdHNYR3h3ckNWemdvV2U4WHlQRU5kdURKdktLQjN2WEVncWtjTGRoUWt2MWtKX2pLQlFQRkt0NDYzQW9mMUQzRzVJaGVlbDhKMHZUUm1hVDdQNVkwNVNHelAzM1VXbG95cS1fa3hxT0g4WnZ1MkR2NEtwZzNMTjM2VW1sd2kwS1IyZUxkaW1FMDRfaHJaR0NBMWVnUnN5UG80RzVFamhNdnFGY1BsaHYzajJSbzZDWjExd2ZCbUHSAeABQVVfeXFMTTVWbDNVM0tmeHRncDBWY3lqekhCMDYwdlE1X2FNUU9PeHQzUFRBUDh5Nl9xSzlYa0RXRFZrb1ZPYUV1VkkxT1JsWUVWZ2lkbFpRTkhzaUo1WVVDbWU2TENVc2JaUnVEaWtycTVQNmNpQmluWWRReHZ6czV4TFJRNGFzSnBjWUtHbzQ4WkREOEcwTTFpQ1NSQ0dpaGtlbnN4Y2trenJ5YWJpdF9Hb0N6aGUzdU5EUkh0TjJYSVlGc0h1WXNWNDlBU0Fndkxsb2Y4X2dlWGVhTG51YXAtZnRIYUU?oc=5",
           "publisher": "Amar Ujala",
@@ -67,10 +59,11 @@
       "sources_checked": [
         "Google News — తెలుగు",
         "TV9 Telugu",
-        "ABP Desam",
+        "ABP Desam"
+      ],
+      "sources_unavailable": [
         "Sakshi"
       ],
-      "sources_unavailable": [],
       "using_previous": false,
       "articles": [
         {
@@ -80,14 +73,6 @@
           "language": "te",
           "published_at": "2026-10-21T07:00:00+00:00",
           "summary": "విదేశాల్లో ముఠాగా ఏర్పడి ఏఐ సాయంతో కెనడా బ్యాంకులను మోసం చేసిన భారత్- పాకిస్థానీలు!"
-        },
-        {
-          "title": "బ్యాంకులపై సైబర్ దాడుల కలకలం.. అసలేం జరుగుతోంది?",
-          "url": "https://tv9telugu.com/videos/indian-banks-cyber-attacks-sbi-data-leak-axis-bank-incident-and-rs-92-54-crore-fraud-video-tv9d-1992212.html",
-          "publisher": "TV9 Telugu",
-          "language": "te",
-          "published_at": "2026-12-31T09:39:22+00:00",
-          "summary": "బ్యాంక్ ఆఫ్ మహారాష్ట్రలో 1,113 అనధికార లావాదేవీల ద్వారా రూ.92.54 కోట్ల మోసం జరిగినట్లు ఆరోపణలు రావడం ఆందోళన కలిగిస్తోంది."
         }
       ]
     }
